@@ -1,191 +1,337 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- EDITA: tu nombre y una descripción corta (aparece en Google) -->
-<title>Tu Nombre · Desarrollador de aplicaciones</title>
-<meta name="description" content="Portfolio de Tu Nombre, técnico superior en DAM y DAW.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #eef1f4;
-    --ink: #14213d;
-    --muted: #51607a;
-    --line: #c9d1db;
-    --accent: #2447e0;
-    --accent-ink: #ffffff;
-    --head: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-    --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alicia De Diego Díaz · Desarrollador de aplicaciones Junior</title>
+  <meta name="description" content="Portfolio de Alicia De Diego Díaz, técnico superior en DAM y DAW.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
+  <style>
     :root {
-      --bg: #0f1626;
-      --ink: #e8edf6;
-      --muted: #9aa8c2;
-      --line: #28344d;
-      --accent: #7f9bff;
-      --accent-ink: #0f1626;
+      --bg: #eef1f4;
+      --ink: #14213d;
+      --muted: #51607a;
+      --line: #c9d1db;
+      --accent: #2447e0;
+      --accent-ink: #ffffff;
+      --head: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
     }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 400 1.0625rem/1.6 var(--body);
-  }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-  .wrap {
-    max-width: 68rem;
-    margin: 0 auto;
-    padding: 3rem 1.5rem 4rem;
-    display: grid;
-    grid-template-columns: 17rem 1fr;
-    gap: 4rem;
-  }
-  header.side { position: sticky; top: 3rem; align-self: start; }
-  h1 {
-    font: 800 clamp(2.4rem, 5vw, 3.4rem)/1 var(--head);
-    letter-spacing: -0.02em;
-    margin: 0 0 1rem;
-  }
-  .role { margin: 0 0 1.5rem; color: var(--muted); }
-  nav ul, .links { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
-  .links { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-  nav a { color: var(--ink); text-decoration: none; font-weight: 500; }
-  nav a:hover { color: var(--accent); }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1626;
+        --ink: #e8edf6;
+        --muted: #9aa8c2;
+        --line: #28344d;
+        --accent: #7f9bff;
+        --accent-ink: #0f1626;
+      }
+    }
 
-  section { padding-bottom: 3.5rem; }
-  h2 { font: 700 1.6rem/1.2 var(--head); margin: 0 0 1.5rem; }
-  .intro { font-size: 1.25rem; max-width: 36rem; margin: 0 0 3.5rem; }
+    * {
+      box-sizing: border-box;
+    }
 
-  /* Proyectos: filas separadas por una línea, no tarjetas */
-  .project { padding: 1.75rem 0; border-top: 1px solid var(--line); }
-  .project:last-child { border-bottom: 1px solid var(--line); }
-  .project h3 { font: 700 1.35rem/1.25 var(--head); margin: 0 0 .25rem; }
-  .meta { color: var(--muted); font-size: .95rem; margin: 0 0 .75rem; }
-  .project p { margin: 0 0 .9rem; max-width: 40rem; }
-  .project .mine { color: var(--muted); }
-  .tags { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: 0 0 1rem; }
-  .tags li { border: 1px solid var(--line); border-radius: 4px; padding: .1rem .55rem; font-size: .875rem; }
-  .actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn {
-    background: var(--accent); color: var(--accent-ink);
-    padding: .45rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 500;
-  }
-  .btn:hover { filter: brightness(1.1); }
-  .btn.alt { background: none; color: var(--accent); border: 1px solid var(--accent); }
+    html {
+      scroll-behavior: smooth;
+    }
 
-  .stack { display: grid; grid-template-columns: 9rem 1fr; gap: .5rem 1rem; margin: 0; }
-  .stack dt { font-weight: 500; }
-  .stack dd { margin: 0; color: var(--muted); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 1.0625rem/1.6 var(--body);
+    }
 
-  @media (max-width: 52rem) {
-    .wrap { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 2rem; }
-    header.side { position: static; }
-    .stack { grid-template-columns: 1fr; }
-    .stack dd { margin-bottom: .6rem; }
-  }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .wrap {
+      max-width: 68rem;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 17rem 1fr;
+      gap: 4rem;
+    }
+
+    header.side {
+      position: sticky;
+      top: 3rem;
+      align-self: start;
+    }
+
+    h1 {
+      font: 800 clamp(2.4rem, 5vw, 3.4rem)/1 var(--head);
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+    }
+
+    .role {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+    }
+
+    nav ul,
+    .links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: .4rem;
+    }
+
+    .links {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding-bottom: 3.5rem;
+    }
+
+    h2 {
+      font: 700 1.6rem/1.2 var(--head);
+      margin: 0 0 1.5rem;
+    }
+
+    .intro {
+      font-size: 1.25rem;
+      max-width: 36rem;
+      margin: 0 0 3.5rem;
+    }
+
+    /* Proyectos: filas separadas por una línea, no tarjetas */
+    .project {
+      padding: 1.75rem 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .project:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project h3 {
+      font: 700 1.35rem/1.25 var(--head);
+      margin: 0 0 .25rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: .95rem;
+      margin: 0 0 .75rem;
+    }
+
+    .project p {
+      margin: 0 0 .9rem;
+      max-width: 40rem;
+    }
+
+    .project .mine {
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+    }
+
+    .tags li {
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: .1rem .55rem;
+      font-size: .875rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: .45rem 1rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      filter: brightness(1.1);
+    }
+
+    .btn.alt {
+      background: none;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .stack {
+      display: grid;
+      grid-template-columns: 9rem 1fr;
+      gap: .5rem 1rem;
+      margin: 0;
+    }
+
+    .stack dt {
+      font-weight: 500;
+    }
+
+    .stack dd {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    @media (max-width: 52rem) {
+      .wrap {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding-top: 2rem;
+      }
+
+      header.side {
+        position: static;
+      }
+
+      .stack {
+        grid-template-columns: 1fr;
+      }
+
+      .stack dd {
+        margin-bottom: .6rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="wrap">
+  <div class="wrap">
 
-  <header class="side">
-    <!-- EDITA: tu nombre y lo que eres -->
-    <h1>Tu Nombre</h1>
-    <p class="role">Técnico superior en Desarrollo de Aplicaciones Multiplataforma y Web</p>
-    <nav aria-label="Secciones">
-      <ul>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+    <header class="side">
+      <h1>Alicia De Diego Díaz</h1>
+      <p class="role">Técnico superior en Desarrollo de Aplicaciones Multiplataforma y Web - Junior</p>
+      <nav aria-label="Secciones">
+        <ul>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <ul class="links">
+        <li><a href="https://github.com/addiego">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/alicia-de-diego-d%C3%ADaz-41479b358/">LinkedIn</a></li>
+        <li><a href="mailto:aliciaddiegod@gmail.com">aliciaddiegod@gmail.com</a></li>
       </ul>
-    </nav>
-    <ul class="links">
-      <!-- EDITA: tus enlaces -->
-      <li><a href="https://github.com/tuusuario">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/tuusuario">LinkedIn</a></li>
-      <li><a href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a></li>
-    </ul>
-  </header>
+    </header>
 
-  <main>
-    <p class="intro">
-      <!-- EDITA: 1 o 2 frases: qué haces y qué buscas -->
-      Desarrollo aplicaciones móviles, de escritorio y web. Busco mi primer puesto como desarrollador,
-      preferiblemente en un equipo donde pueda seguir aprendiendo.
-    </p>
-
-    <section id="proyectos">
-      <h2>Proyectos</h2>
-
-      <!-- EDITA: copia y pega este bloque <article> por cada proyecto (de 4 a 6) -->
-      <article class="project">
-        <h3>Nombre del proyecto web (DAW)</h3>
-        <p class="meta">Proyecto final de ciclo · 2025</p>
-        <p>Qué hace la aplicación y qué problema resuelve, en una o dos frases.</p>
-        <p class="mine">Mi parte: backend y base de datos (si fue en grupo, indica qué hiciste tú).</p>
-        <ul class="tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
-        <div class="actions">
-          <a class="btn" href="https://tu-demo.netlify.app">Ver demo</a>
-          <a class="btn alt" href="https://github.com/tuusuario/proyecto-web">Ver código</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>Nombre de la app móvil o de escritorio (DAM)</h3>
-        <p class="meta">Proyecto de módulo · 2024</p>
-        <p>Qué hace la aplicación y para quién está pensada.</p>
-        <p class="mine">Mi parte: diseño de la interfaz y conexión con la API.</p>
-        <ul class="tags"><li>Kotlin</li><li>Android Studio</li><li>SQLite</li></ul>
-        <div class="actions">
-          <a class="btn" href="https://youtu.be/tu-video">Ver vídeo</a>
-          <a class="btn alt" href="https://github.com/tuusuario/app-movil">Ver código</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>Proyecto personal o de grupo</h3>
-        <p class="meta">Java · 2024</p>
-        <p>Descripción breve. Si no se puede desplegar, enlaza una captura o un vídeo corto.</p>
-        <ul class="tags"><li>Java</li><li>JavaFX</li><li>MySQL</li></ul>
-        <div class="actions">
-          <a class="btn alt" href="https://github.com/tuusuario/proyecto-java">Ver código</a>
-        </div>
-      </article>
-    </section>
-
-    <section id="sobre-mi">
-      <h2>Sobre mí</h2>
-      <p style="max-width:40rem">
-        <!-- EDITA: formación, qué te gusta y cómo trabajas -->
-        Me formé en DAM y DAW. Me gusta entender cómo funciona una aplicación de principio a fin,
-        desde la base de datos hasta la pantalla.
+    <main>
+      <p class="intro">
+        Soy un desarrollador junior de aplicaciones móviles, de escritorio y web. Busco mi primer puesto como desarrollador,
+        preferiblemente en un equipo donde pueda seguir aprendiendo.
+        Tengo preferencia por el desarrollo web, tanto frontend como backend, pero me desenvuelvo bien en el resto de desarrollo.
       </p>
-      <dl class="stack">
-        <!-- EDITA: tu stack real -->
-        <dt>Lenguajes</dt><dd>Java, Kotlin, JavaScript, SQL</dd>
-        <dt>Web</dt><dd>HTML, CSS, React, Node.js</dd>
-        <dt>Datos</dt><dd>MySQL, PostgreSQL, SQLite</dd>
-        <dt>Herramientas</dt><dd>Git, GitHub, Android Studio, Docker</dd>
-        <dt>Idiomas</dt><dd>Español (nativo), Inglés (B2)</dd>
-      </dl>
-    </section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <p>La forma más rápida es el correo: <a href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a>.</p>
-    </section>
-  </main>
+      <section id="proyectos">
+        <h2>Proyectos</h2>
 
-</div>
+        <!-- EDITA: copia y pega este bloque <article> por cada proyecto (de 4 a 6) -->
+        <article class="project">
+          <h3>PartyDrop · App Android (DAM)</h3>
+          <p class="meta">Proyecto fin de grado DAM · 2026</p>
+          <p>Se trata de una app de juegos diseñada para fomentar la interactividad entre jugadores en la vida real.</p>
+          <p class="mine">Mi parte: diseño de la interfaz y conexión con la API.</p>
+          <ul class="tags">
+            <li>Android Studio</li>
+            <li>Java</li>
+            <li>SQLite</li>
+            <li>Firebase</li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="https://partydroptfg.netlify.app/">Web PartyDrop</a>
+            <a class="btn alt" href="https://github.com/addiego/TFG_DAM">Ver repositorio</a>
+          </div>
+        </article>
+
+        <!--<article class="project">
+          <h3>Proyecto personal o de grupo</h3>
+          <p class="meta">Java · 2024</p>
+          <p>Descripción breve. Si no se puede desplegar, enlaza una captura o un vídeo corto.</p>
+          <ul class="tags">
+            <li>Java</li>
+            <li>JavaFX</li>
+            <li>MySQL</li>
+          </ul>
+          <div class="actions">
+            <a class="btn alt" href="https://github.com/tuusuario/proyecto-java">Ver código</a>
+          </div>
+        </article>
+      </section>-->
+
+      <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p style="max-width:40rem">
+          Me formé en DAM y DAW. Me gusta entender cómo funciona una aplicación de principio a fin,
+          desde la base de datos hasta la pantalla.
+        </p>
+        <dl class="stack">
+          <!-- EDITA: tu stack real -->
+          <dt>Lenguajes</dt>
+          <dd>Java, C#, JavaScript, SQL</dd>
+          <dt>Web</dt>
+          <dd>HTML, CSS, React, Node.js</dd>
+          <dt>Datos</dt>
+          <dd>MySQL, PostgreSQL, SQLite</dd>
+          <dt>Herramientas</dt>
+          <dd>Git, GitHub, Android Studio, .NET</dd>
+          <dt>Idiomas</dt>
+          <dd>Español (nativo), Inglés (B2)</dd>
+        </dl>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>La forma más rápida es el correo: <a href="mailto:aliciaddiegod@gmail.com">aliciaddiegod@gmail.com</a>.</p>
+      </section>
+    </main>
+
+  </div>
 </body>
+
 </html>
